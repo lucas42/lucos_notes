@@ -30,7 +30,7 @@
     "ws": "^8.23.1"
   },
   "devDependencies": {
-    "folder-hash": "^4.1.4",
+    "folder-hash": "^6.0.0",
     "idb": "^8.0.4",
     "jest": "^30.5.2",
     "lucos_navbar": "^2.3.2",
