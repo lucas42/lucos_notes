@@ -6,13 +6,15 @@ async function getTemplate(templateid) {
 }
 
 async function getAllTemplates() {
-	const [listTemplate, listoflistsTemplate, errorTemplate] = await Promise.all([
+	const [listTemplate, phrasebookTemplate, listoflistsTemplate, errorTemplate] = await Promise.all([
 		getTemplate('list'),
+		getTemplate('phrasebook'),
 		getTemplate('listoflists'),
 		getTemplate('error'),
 	]);
 	return {
 		'list': listTemplate,
+		'phrasebook': phrasebookTemplate,
 		'listoflists': listoflistsTemplate,
 		'error': errorTemplate,
 	}
